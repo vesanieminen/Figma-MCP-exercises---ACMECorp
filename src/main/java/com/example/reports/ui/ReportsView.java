@@ -177,17 +177,28 @@ public class ReportsView extends VerticalLayout {
     // Sample data — replace with real service call
     private List<ReportItem> sampleReports() {
         return List.of(
-                new ReportItem("Deutschland", "March 2026", "https://picsum.photos/seed/berlin/600/300", true),
-                new ReportItem("Czechia", "March 2026", "https://picsum.photos/seed/prague/600/300", true),
-                new ReportItem("Sweden", "March 2026", "https://picsum.photos/seed/stockholm/600/300", false),
-                new ReportItem("Austria", "March 2026", "https://picsum.photos/seed/vienna/600/300", false),
-                new ReportItem("Finland", "March 2026", "https://picsum.photos/seed/helsinki/600/300", false),
-                new ReportItem("Deutschland", "February 2026", "https://picsum.photos/seed/munich/600/300", false),
-                new ReportItem("Czechia", "February 2026", "https://picsum.photos/seed/brno/600/300", false),
-                new ReportItem("Norway", "February 2026", "https://picsum.photos/seed/oslo/600/300", false),
-                new ReportItem("Sweden", "February 2026", "https://picsum.photos/seed/malmo/600/300", false),
-                new ReportItem("Austria", "January 2026", "https://picsum.photos/seed/salzburg/600/300", false),
-                new ReportItem("Finland", "January 2026", "https://picsum.photos/seed/tampere/600/300", false)
+                new ReportItem("Deutschland", "March 2026",
+                        "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?w=640&q=70", true), // Berlin TV tower
+                new ReportItem("Czechia", "March 2026",
+                        "https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=640&q=70", true), // Prague Charles Bridge
+                new ReportItem("Sweden", "March 2026",
+                        "https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=640&q=70", false), // Stockholm sunset
+                new ReportItem("Austria", "March 2026",
+                        "https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=640&q=70", false), // Vienna
+                new ReportItem("Finland", "March 2026",
+                        "https://images.unsplash.com/photo-1538332576228-eb5b4c4de6f5?w=640&q=70", false), // Helsinki cathedral
+                new ReportItem("Deutschland", "February 2026",
+                        "https://images.unsplash.com/photo-1560969184-10fe8719e047?w=640&q=70", false), // Berlin Reichstag
+                new ReportItem("Czechia", "February 2026",
+                        "https://images.unsplash.com/photo-1592906209472-a36b1f3782ef?w=640&q=70", false), // Prague rooftops
+                new ReportItem("Norway", "February 2026",
+                        "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=640&q=70", false), // Oslo
+                new ReportItem("Sweden", "February 2026",
+                        "https://images.unsplash.com/photo-1568797629192-789acf8e4df3?w=640&q=70", false), // Stockholm Gamla Stan
+                new ReportItem("Austria", "January 2026",
+                        "https://images.unsplash.com/photo-1573599852326-2d4da0bbe613?w=640&q=70", false), // Vienna
+                new ReportItem("Finland", "January 2026",
+                        "https://images.unsplash.com/photo-1565452344518-47faca79dc69?w=640&q=70", false) // Helsinki
         );
     }
 }
