@@ -1,0 +1,54 @@
+.employees-header {
+    border-bottom: 1px solid var(--vaadin-border-color);
+}
+
+.employees-tabs {
+    border-bottom: none;
+}
+
+.employees-toolbar {
+    border-bottom: 1px solid var(--vaadin-border-color);
+}
+
+.employee-form {
+    background: var(--vaadin-background-color);
+}
+
+.employee-form .form-title {
+    font-size: var(--aura-font-size-xl);
+    font-weight: var(--aura-font-weight-semibold);
+    margin: 0;
+}
+
+.employee-form .form-subtitle {
+    color: var(--vaadin-text-color-secondary);
+    font-size: var(--aura-font-size-s);
+}
+
+.employee-form .section-heading {
+    font-size: var(--aura-font-size-m);
+    font-weight: var(--aura-font-weight-semibold);
+}
+
+.employee-form .role-section {
+    margin-top: var(--vaadin-gap-m);
+}
+
+.employee-form .form-footer {
+    border-top: 1px solid var(--vaadin-border-color);
+    padding-top: var(--vaadin-padding-m);
+    margin-top: auto;
+}
+
+.employee-form .assigned-tasks-badge {
+    flex: 0 0 auto;
+}
+
+.employee-form .status-radio {
+    --vaadin-radio-group-direction: row;
+}
+
+.employee-form .main-form,
+.employee-form .role-section vaadin-form-layout {
+    --vaadin-form-layout-column-spacing: var(--vaadin-gap-m);
+}

@@ -1,0 +1,71 @@
+.reports-header h1 {
+    font-size: var(--aura-font-size-xl);
+    font-weight: var(--aura-font-weight-semibold);
+    margin: 0;
+}
+
+.reports-toolbar {
+    border-bottom: 1px solid var(--vaadin-border-color);
+}
+
+.kpi {
+    gap: var(--vaadin-gap-xs);
+}
+
+.kpi-label {
+    color: var(--vaadin-text-color-secondary);
+    font-size: var(--aura-font-size-s);
+}
+
+.kpi-value {
+    font-size: var(--aura-font-size-xl);
+    font-weight: var(--aura-font-weight-semibold);
+}
+
+.kpi-divider {
+    width: 1px;
+    align-self: stretch;
+    background-color: var(--vaadin-border-color);
+}
+
+.reports-body {
+    flex: 1;
+    align-items: flex-start;
+    overflow: auto;
+}
+
+.reports-filters {
+    flex: 0 0 300px;
+}
+
+.filters-title {
+    font-size: var(--aura-font-size-m);
+    font-weight: var(--aura-font-weight-semibold);
+    margin: 0 0 var(--vaadin-gap-s);
+}
+
+.filter-label {
+    color: var(--vaadin-text-color);
+    font-size: var(--aura-font-size-s);
+}
+
+.date-range-dash {
+    color: var(--vaadin-text-color-secondary);
+}
+
+.reports-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: var(--vaadin-gap-m);
+}
+
+.reports-grid vaadin-card {
+    height: 100%;
+}
+
+.reports-grid .card-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
