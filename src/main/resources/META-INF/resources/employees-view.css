@@ -1,15 +1,47 @@
-/* Top header strip (tabs) */
+/* Top header strip (tabs) — Figma uses underline-only tabs */
 .employees-header {
     border-bottom: 1px solid var(--vaadin-border-color);
     padding: 0 24px;
+    min-height: 58px;
 }
 
 .employees-header vaadin-tabs {
     width: auto;
 }
 
-.employees-tabs::part(tabs) {
-    border-bottom: none;
+/* Strip Aura's "filled" tab styling — Figma uses underline-only tabs */
+.employees-tabs {
+    --vaadin-tabs-background: transparent;
+    --vaadin-tab-background: transparent;
+    --vaadin-tab-border-color: transparent;
+    --vaadin-tab-border-radius: 0;
+    background: transparent;
+}
+
+.employees-tabs vaadin-tab {
+    padding: 16px 4px;
+    margin: 0 12px 0 0;
+    font-weight: 500;
+    box-shadow: none !important;
+}
+
+.employees-tabs vaadin-tab[selected] {
+    --vaadin-tab-background: transparent;
+    --aura-surface-opacity: 0;
+    color: var(--aura-accent-text-color);
+    border-color: transparent !important;
+    box-shadow: none !important;
+    position: relative;
+}
+
+.employees-tabs vaadin-tab[selected]::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    background: var(--aura-accent-color);
 }
 
 /* Toolbar — KPIs + actions */

@@ -17,8 +17,8 @@ html {
     --aura-font-family: 'Noto Sans', var(--aura-font-family-system);
     --aura-base-font-size: 16;
 
-    /* Input field height — Figma vaadin-input-field-height = 48 */
-    --vaadin-input-field-height: 48px;
+    /* Density — Figma input-field-height: 48 implies spacious+ */
+    --aura-base-size: 24;
 
     /* AppLayout sits flush with the viewport edges in the design */
     --aura-app-layout-inset: 0px;
