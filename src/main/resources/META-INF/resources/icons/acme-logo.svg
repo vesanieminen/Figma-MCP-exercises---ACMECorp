@@ -3,7 +3,7 @@
     <text x="0" y="22" font-size="22" letter-spacing="0.5">ACME</text>
     <text x="0" y="48" font-size="22" font-style="italic" letter-spacing="0.5">CORP</text>
   </g>
-  <g transform="translate(86 4)" fill="none" stroke="#3CC58A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(86 4)" fill="none" stroke="#48ADA3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
     <path d="M4 44 L24 4 L44 44" />
     <path d="M14 44 L24 24 L34 44" />
   </g>
