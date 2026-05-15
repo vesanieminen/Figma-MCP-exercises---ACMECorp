@@ -1,8 +1,1 @@
-/* Brand colors — match Figma AcmeCorp design */
-html {
-    --aura-accent-color-light: #6AB4AC;
-    --aura-accent-color-dark: #6AB4AC;
-    --aura-green: #6AB4AC;
-    --vaadin-primary-color: #6AB4AC;
-    --vaadin-focus-ring-color: #6AB4AC;
-}
+@import "acmecorp-theme.css";
