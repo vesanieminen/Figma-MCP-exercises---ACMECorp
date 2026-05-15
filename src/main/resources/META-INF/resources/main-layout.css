@@ -4,8 +4,11 @@ vaadin-app-layout.acme-shell::part(navbar) {
     display: none;
 }
 
-vaadin-app-layout.acme-shell::part(drawer) {
+vaadin-app-layout.acme-shell {
     --vaadin-app-layout-drawer-width: 272px;
+}
+
+vaadin-app-layout.acme-shell::part(drawer) {
     background: #395567;
     background-image: none;
 }
