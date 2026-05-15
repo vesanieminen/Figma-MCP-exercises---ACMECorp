@@ -70,6 +70,19 @@
     color: var(--vaadin-text-color-secondary);
 }
 
+.date-range-row {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.date-range-row vaadin-date-picker {
+    min-width: 0;
+    flex: 1 1 0;
+    width: auto;
+}
+
 .reports-grid {
     flex: 1;
     display: grid;

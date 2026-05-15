@@ -30,3 +30,15 @@ html {
     --vaadin-input-field-border-color: #1c425a29;
     --vaadin-input-field-border-width: 1px;
 }
+
+/* Primary button — Figma uses the flat accent color #6AB4AC, not the
+   surface-level-3 darkening Aura applies by default. */
+vaadin-button[theme~="primary"] {
+    --aura-surface-opacity: 0;
+    background: var(--aura-accent-color) !important;
+    color: #fff !important;
+}
+
+vaadin-button[theme~="primary"] vaadin-icon {
+    color: #fff !important;
+}

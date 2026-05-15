@@ -202,6 +202,10 @@ public class EmployeeListView extends VerticalLayout {
             tasksBadge.addThemeVariants(BadgeVariant.SUCCESS);
             tasksBadge.addClassName("assigned-tasks-badge");
 
+            var i18n = new com.vaadin.flow.component.datepicker.DatePicker.DatePickerI18n();
+            i18n.setDateFormat("dd/MM/yyyy");
+            dateOfBirth.setI18n(i18n);
+
             status.setLabel("Status");
             status.setItems(Employee.Status.values());
             status.setItemLabelGenerator(s -> switch (s) {

@@ -119,9 +119,11 @@ public class ReportsView extends VerticalLayout {
         var fromDate = new DatePicker();
         fromDate.setPlaceholder("From");
         fromDate.setAriaLabel("From date");
+        fromDate.setWidth("100%");
         var toDate = new DatePicker();
         toDate.setPlaceholder("To");
         toDate.setAriaLabel("To date");
+        toDate.setWidth("100%");
         fromDate.addValueChangeListener(e -> toDate.setMin(e.getValue()));
 
         var dash = new Span("-");
@@ -132,6 +134,7 @@ public class ReportsView extends VerticalLayout {
         dateRangeRow.setSpacing("var(--vaadin-gap-s)");
         dateRangeRow.setWidthFull();
         dateRangeRow.setFlexGrow(1, fromDate, toDate);
+        dateRangeRow.addClassName("date-range-row");
 
         var dateRangeBlock = new VerticalLayout(dateRangeLabel, dateRangeRow);
         dateRangeBlock.setPadding(false);
