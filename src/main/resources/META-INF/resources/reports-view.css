@@ -44,7 +44,7 @@
     flex: 1;
     align-items: flex-start;
     overflow: auto;
-    padding: 24px;
+    padding: 5px 24px 24px 24px;
     gap: 24px;
     --vaadin-horizontal-layout-gap: 24px;
 }
@@ -73,7 +73,7 @@
 .reports-grid {
     flex: 1;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 256px);
     gap: 16px;
     align-self: stretch;
 }
@@ -86,5 +86,6 @@
     width: 100%;
     height: 160px;
     object-fit: cover;
+    object-position: 0 0;
     display: block;
 }
