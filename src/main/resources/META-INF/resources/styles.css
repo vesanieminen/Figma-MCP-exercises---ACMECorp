@@ -1,1 +1,10 @@
 @import "acmecorp-theme.css";
+
+/* Hide dev-mode floating widgets so they never overlap page content */
+vaadin-dev-tools,
+copilot-main,
+copilot-indicator,
+copilot-loader {
+    display: none !important;
+}
+

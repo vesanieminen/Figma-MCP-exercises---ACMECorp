@@ -71,7 +71,7 @@ public final class MainLayout extends AppLayout {
         nav.add(section("Sales", new SideNavItem[]{
                 item("Orders", OrdersView.class, VaadinIcon.CLIPBOARD_TEXT),
                 item("Deliveries", DeliveriesView.class, VaadinIcon.TRUCK),
-                item("Reports", ReportsView.class, VaadinIcon.CHART)
+                item("Reports", ReportsView.class, VaadinIcon.CHART_LINE)
         }));
 
         nav.add(section("Resources", new SideNavItem[]{

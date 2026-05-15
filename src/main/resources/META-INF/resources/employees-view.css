@@ -1,3 +1,4 @@
+/* Top header strip (tabs) */
 .employees-header {
     border-bottom: 1px solid var(--vaadin-border-color);
     padding: 0 24px;
@@ -11,6 +12,7 @@
     border-bottom: none;
 }
 
+/* Toolbar — KPIs + actions */
 .employees-toolbar {
     border-bottom: 1px solid var(--vaadin-border-color);
     padding: 24px;
@@ -51,11 +53,18 @@
     background-color: var(--vaadin-border-color);
 }
 
+/* Detail area background — matches Figma F9FAFB */
+vaadin-master-detail-layout::part(detail) {
+    background: #F9FAFB;
+}
+
+/* Employee detail form, sitting inside the gray detail panel */
 .employee-form {
-    background: var(--vaadin-background-color);
+    background: #F9FAFB;
     padding: 24px;
     gap: 24px;
     height: 100%;
+    box-sizing: border-box;
 }
 
 .employee-form .form-title {
@@ -92,13 +101,12 @@
     align-self: center;
 }
 
-.employee-form vaadin-radio-group[theme~="horizontal"] {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
 .employee-form vaadin-radio-group[theme~="horizontal"]::part(group-field) {
     flex-direction: row;
     gap: 24px;
+}
+
+/* Highlight selected grid row with light teal tint (matches Figma) */
+vaadin-grid {
+    --vaadin-grid-row-selected-background-color: #EBF6F0;
 }

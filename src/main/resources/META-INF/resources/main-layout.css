@@ -6,6 +6,8 @@ vaadin-app-layout.acme-shell::part(navbar) {
 
 vaadin-app-layout.acme-shell::part(drawer) {
     --vaadin-app-layout-drawer-width: 272px;
+    background: #395567;
+    background-image: none;
 }
 
 vaadin-app-layout.acme-shell .drawer-inner {
@@ -46,10 +48,50 @@ vaadin-app-layout.acme-shell vaadin-side-nav-item {
     margin-bottom: 2px;
 }
 
+vaadin-app-layout.acme-shell vaadin-side-nav-item {
+    --vaadin-side-nav-item-background: transparent;
+    --vaadin-side-nav-item-text-color: #fff;
+    --aura-accent-color: #fff;
+    --aura-accent-color-light: #fff;
+    --aura-accent-color-dark: #fff;
+    --aura-accent-text-color: #fff;
+    --aura-accent-text-color-light: #fff;
+    --aura-accent-text-color-dark: #fff;
+    --vaadin-color-accent: #fff;
+    margin-bottom: 2px;
+    color: #fff !important;
+}
+
 vaadin-app-layout.acme-shell vaadin-side-nav-item::part(item) {
     border-radius: 8px;
     padding: 8px 12px;
     min-height: 40px;
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item::part(link) {
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item:hover::part(item) {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item[active]::part(item) {
+    background: rgba(255, 255, 255, 0.14) !important;
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item[active]::part(link) {
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item > vaadin-icon {
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item[active] > vaadin-icon {
+    color: #fff !important;
 }
 
 vaadin-app-layout.acme-shell .nav-spacer {
