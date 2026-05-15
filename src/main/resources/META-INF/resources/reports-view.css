@@ -45,6 +45,8 @@
     align-items: flex-start;
     overflow: auto;
     padding: 24px;
+    gap: 24px;
+    --vaadin-horizontal-layout-gap: 24px;
 }
 
 .reports-filters {
