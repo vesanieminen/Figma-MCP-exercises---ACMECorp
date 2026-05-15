@@ -80,12 +80,27 @@
 
 .reports-grid vaadin-card {
     height: 100%;
+    --vaadin-card-padding: 0;
 }
 
-.reports-grid .card-image {
-    width: 100%;
-    height: 160px;
+.reports-grid vaadin-card [slot="media"] {
+    width: 100% !important;
+    margin: 0 !important;
+    height: 160px !important;
     object-fit: cover;
-    object-position: 0 0;
     display: block;
+}
+
+.reports-grid vaadin-card > [slot="title"],
+.reports-grid vaadin-card > [slot="subtitle"],
+.reports-grid vaadin-card > [slot="header-suffix"] {
+    padding-inline: 16px;
+}
+
+.reports-grid vaadin-card > [slot="title"] {
+    padding-top: 16px;
+}
+
+.reports-grid vaadin-card > [slot="subtitle"] {
+    padding-bottom: 16px;
 }
