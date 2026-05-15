@@ -58,6 +58,7 @@ public class ReportsView extends VerticalLayout {
         kpis.setSpacing("var(--vaadin-gap-l)");
 
         var newReport = new Button("New report", VaadinIcon.PLUS.create());
+        newReport.addClassName("new-report-btn");
 
         var toolbar = new HorizontalLayout(kpis, newReport);
         toolbar.setWidthFull();

@@ -16,6 +16,16 @@
     padding: 24px;
 }
 
+vaadin-button.new-report-btn {
+    color: var(--aura-accent-color) !important;
+    --vaadin-button-text-color: var(--aura-accent-color);
+    --vaadin-icon-color: var(--aura-accent-color);
+}
+
+vaadin-button.new-report-btn vaadin-icon {
+    color: var(--aura-accent-color) !important;
+}
+
 .kpi {
     gap: 6px;
 }
