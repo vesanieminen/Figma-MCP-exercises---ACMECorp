@@ -1,25 +1,37 @@
+.reports-header {
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--vaadin-border-color);
+}
+
 .reports-header h1 {
-    font-size: var(--aura-font-size-xl);
-    font-weight: var(--aura-font-weight-semibold);
+    font-size: 22px;
+    font-weight: 600;
     margin: 0;
+    line-height: 28px;
+    letter-spacing: -0.01em;
 }
 
 .reports-toolbar {
     border-bottom: 1px solid var(--vaadin-border-color);
+    padding: 24px;
 }
 
 .kpi {
-    gap: var(--vaadin-gap-xs);
+    gap: 6px;
 }
 
 .kpi-label {
     color: var(--vaadin-text-color-secondary);
-    font-size: var(--aura-font-size-s);
+    font-size: 14px;
+    line-height: 20px;
 }
 
 .kpi-value {
-    font-size: var(--aura-font-size-xl);
-    font-weight: var(--aura-font-weight-semibold);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+    letter-spacing: -0.01em;
+    color: var(--vaadin-text-color);
 }
 
 .kpi-divider {
@@ -32,6 +44,7 @@
     flex: 1;
     align-items: flex-start;
     overflow: auto;
+    padding: 24px;
 }
 
 .reports-filters {
@@ -39,14 +52,16 @@
 }
 
 .filters-title {
-    font-size: var(--aura-font-size-m);
-    font-weight: var(--aura-font-weight-semibold);
-    margin: 0 0 var(--vaadin-gap-s);
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 12px;
+    line-height: 24px;
 }
 
 .filter-label {
     color: var(--vaadin-text-color);
-    font-size: var(--aura-font-size-s);
+    font-size: 14px;
+    line-height: 20px;
 }
 
 .date-range-dash {
@@ -56,8 +71,9 @@
 .reports-grid {
     flex: 1;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: var(--vaadin-gap-m);
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    align-self: stretch;
 }
 
 .reports-grid vaadin-card {
@@ -68,4 +84,5 @@
     width: 100%;
     height: 160px;
     object-fit: cover;
+    display: block;
 }

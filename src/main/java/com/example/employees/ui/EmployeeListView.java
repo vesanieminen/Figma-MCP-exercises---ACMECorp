@@ -26,7 +26,6 @@ import com.vaadin.flow.component.tabs.Tab;
 import com.vaadin.flow.component.tabs.Tabs;
 import com.vaadin.flow.component.textfield.EmailField;
 import com.vaadin.flow.component.textfield.TextField;
-import com.vaadin.flow.router.Menu;
 import com.vaadin.flow.router.PageTitle;
 import com.vaadin.flow.router.Route;
 
@@ -35,9 +34,8 @@ import java.time.Period;
 
 @Route(value = "employees")
 @PageTitle("Employees")
-@Menu(order = 2, title = "Employees")
 @StyleSheet("employees-view.css")
-class EmployeeListView extends VerticalLayout {
+public class EmployeeListView extends VerticalLayout {
 
     private final EmployeeService employeeService;
 
@@ -45,7 +43,7 @@ class EmployeeListView extends VerticalLayout {
     private final EmployeeForm form;
     private final MasterDetailLayout masterDetail = new MasterDetailLayout();
 
-    EmployeeListView(EmployeeService employeeService) {
+    public EmployeeListView(EmployeeService employeeService) {
         this.employeeService = employeeService;
         this.form = new EmployeeForm();
 
@@ -66,7 +64,6 @@ class EmployeeListView extends VerticalLayout {
         var employeeListTab = new Tab("Employee List");
         var orgChartTab = new Tab("Organization Chart");
         var tabs = new Tabs(employeeListTab, orgChartTab);
-        tabs.setWidthFull();
         tabs.addClassName("employees-tabs");
 
         var header = new HorizontalLayout(tabs);
@@ -95,7 +92,7 @@ class EmployeeListView extends VerticalLayout {
 
         var toolbar = new HorizontalLayout(kpis, actions);
         toolbar.setWidthFull();
-        toolbar.setPadding(true);
+        toolbar.setPadding(false);
         toolbar.setAlignItems(FlexComponent.Alignment.CENTER);
         toolbar.setJustifyContentMode(FlexComponent.JustifyContentMode.BETWEEN);
         toolbar.addClassName("employees-toolbar");
@@ -146,7 +143,7 @@ class EmployeeListView extends VerticalLayout {
         grid.addColumn(Employee::getFullName).setHeader("Name").setAutoWidth(true).setFlexGrow(1);
         grid.addColumn(Employee::getDepartment).setHeader("Department").setAutoWidth(true);
         grid.addColumn(Employee::getJobTitle).setHeader("Job title").setAutoWidth(true);
-        grid.addComponentColumn(this::createStatusBadge).setHeader("Status").setAutoWidth(true);
+        grid.addComponentColumn(this::createStatusBadge).setHeader("Status").setWidth("130px").setFlexGrow(0);
         grid.addColumn(e -> e.getJoinedOn() == null ? "" : e.getJoinedOn().toString())
                 .setHeader("Started").setAutoWidth(true);
 
@@ -196,8 +193,8 @@ class EmployeeListView extends VerticalLayout {
         EmployeeForm() {
             addClassName("employee-form");
             setSizeFull();
-            setPadding(true);
-            setSpacing("var(--vaadin-gap-m)");
+            setPadding(false);
+            setSpacing(false);
 
             department.setItems("Marketing", "Deliveries", "Finance", "HR", "Engineering");
             jobTitle.setItems("Content strategist", "Logistics handler", "Accountant",

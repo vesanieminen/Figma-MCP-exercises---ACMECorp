@@ -19,7 +19,6 @@ import com.vaadin.flow.component.badge.Badge;
 import com.vaadin.flow.component.badge.BadgeVariant;
 import com.vaadin.flow.component.textfield.TextField;
 import com.vaadin.flow.component.dependency.StyleSheet;
-import com.vaadin.flow.router.Menu;
 import com.vaadin.flow.router.PageTitle;
 import com.vaadin.flow.router.Route;
 
@@ -27,11 +26,10 @@ import java.util.List;
 
 @Route(value = "reports")
 @PageTitle("Reports")
-@Menu(order = 3, title = "Reports")
 @StyleSheet("reports-view.css")
-class ReportsView extends VerticalLayout {
+public class ReportsView extends VerticalLayout {
 
-    ReportsView() {
+    public ReportsView() {
         setSizeFull();
         setPadding(false);
         setSpacing(false);
@@ -41,7 +39,7 @@ class ReportsView extends VerticalLayout {
 
     private Component createHeader() {
         var header = new HorizontalLayout(new H1("Reports"));
-        header.setPadding(true);
+        header.setPadding(false);
         header.setWidthFull();
         header.setAlignItems(FlexComponent.Alignment.CENTER);
         header.addClassName("reports-header");
@@ -63,7 +61,7 @@ class ReportsView extends VerticalLayout {
 
         var toolbar = new HorizontalLayout(kpis, newReport);
         toolbar.setWidthFull();
-        toolbar.setPadding(true);
+        toolbar.setPadding(false);
         toolbar.setAlignItems(FlexComponent.Alignment.CENTER);
         toolbar.setJustifyContentMode(FlexComponent.JustifyContentMode.BETWEEN);
         toolbar.addClassName("reports-toolbar");
@@ -92,8 +90,8 @@ class ReportsView extends VerticalLayout {
     private Component createBody() {
         var body = new HorizontalLayout(createFiltersPanel(), createReportGrid());
         body.setWidthFull();
-        body.setPadding(true);
-        body.setSpacing("var(--vaadin-gap-l)");
+        body.setPadding(false);
+        body.setSpacing("24px");
         body.expand(body.getComponentAt(1));
         body.setFlexGrow(0, body.getComponentAt(0));
         body.addClassName("reports-body");
@@ -111,8 +109,9 @@ class ReportsView extends VerticalLayout {
         var regions = new MultiSelectComboBox<String>("Regions");
         regions.setItems("Nordics", "Central Europe", "Western Europe",
                 "Southern Europe", "Eastern Europe", "Baltics");
-        regions.setValue(java.util.Set.of("Nordics", "Central Europe"));
+        regions.setValue(new java.util.LinkedHashSet<>(java.util.List.of("Nordics", "Central Europe")));
         regions.setWidthFull();
+        regions.setAutoExpand(com.vaadin.flow.component.combobox.MultiSelectComboBox.AutoExpandMode.BOTH);
 
         var dateRangeLabel = new Span("Date range");
         dateRangeLabel.addClassName("filter-label");

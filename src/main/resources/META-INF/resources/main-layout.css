@@ -1,0 +1,140 @@
+/* AcmeCorp dark drawer theme */
+
+vaadin-app-layout.acme-shell::part(drawer) {
+    --vaadin-app-layout-drawer-width: 272px;
+    background: #34495E;
+    border-inline-end: 0;
+}
+
+vaadin-app-layout.acme-shell::part(navbar) {
+    display: none;
+}
+
+vaadin-app-layout.acme-shell .drawer-inner {
+    background: #34495E;
+    color: #fff;
+    padding: 0;
+    gap: 0;
+}
+
+vaadin-app-layout.acme-shell .logo-container {
+    padding: 24px 24px 24px 24px;
+}
+
+vaadin-app-layout.acme-shell .acme-logo {
+    width: 138px;
+    height: 56px;
+    color: #fff;
+}
+
+vaadin-app-layout.acme-shell .acme-nav {
+    flex: 1;
+    padding: 0 16px;
+    gap: 0;
+}
+
+vaadin-app-layout.acme-shell .nav-section {
+    margin-top: 16px;
+}
+
+vaadin-app-layout.acme-shell .nav-section-label {
+    display: block;
+    padding: 6px 12px 6px 12px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav {
+    width: 100%;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item {
+    --vaadin-side-nav-item-background-hover: rgba(255, 255, 255, 0.08);
+    --vaadin-side-nav-item-background-active: rgba(255, 255, 255, 0.16);
+    --vaadin-side-nav-item-color: #fff;
+    --vaadin-side-nav-item-color-active: #fff;
+    --vaadin-color: #fff;
+    --vaadin-color-strong: #fff;
+    --vaadin-color-accent: #fff;
+    --aura-accent-color: #fff;
+    --aura-accent-color-light: #fff;
+    --vaadin-focus-ring-color: rgba(255, 255, 255, 0.4);
+    color: #fff !important;
+    border-radius: 8px;
+    margin-bottom: 2px;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item::part(item) {
+    color: #fff !important;
+    border-radius: 8px;
+    padding: 8px 12px;
+    min-height: 40px;
+    font-weight: 500;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item::part(item):hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item[active] {
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item[active]::part(item) {
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item[active]::part(link) {
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item a {
+    color: inherit !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item vaadin-icon,
+vaadin-app-layout.acme-shell .nav-item-icon {
+    color: #fff;
+    width: 18px;
+    height: 18px;
+    margin-inline-end: 4px;
+}
+
+vaadin-app-layout.acme-shell .nav-spacer {
+    flex: 1;
+    min-height: 0;
+}
+
+vaadin-app-layout.acme-shell .user-button {
+    margin: 12px 16px 16px 16px;
+    padding: 0;
+    color: #fff;
+    width: calc(100% - 32px);
+    align-items: center;
+    gap: 8px;
+}
+
+vaadin-app-layout.acme-shell .user-button .user-avatar {
+    --vaadin-avatar-size: 36px;
+    background: #E89A65;
+    color: #fff;
+    flex: 0 0 auto;
+}
+
+vaadin-app-layout.acme-shell .user-button .user-name {
+    color: #fff;
+    font-size: 14px;
+    flex: 1;
+    padding-inline-start: 4px;
+}
+
+vaadin-app-layout.acme-shell .user-button .user-chevron {
+    color: rgba(255, 255, 255, 0.7);
+    width: 16px;
+    height: 16px;
+}
