@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&display=swap');
+
+html {
+    /* Dark drawer/navbar, light content area */
+    color-scheme: dark;
+    --aura-content-color-scheme: light;
+
+    /* Brand accent — sampled from Figma lumo-primary-color */
+    --aura-accent-color-light: #6ab4ac;
+    --aura-accent-color-dark: #6ab4ac;
+
+    /* Backgrounds — pure white content (Figma lumo-base) and slate drawer (Figma side nav background) */
+    --aura-background-color-light: #ffffff;
+    --aura-background-color-dark: #395567;
+
+    /* Typography — Noto Sans at 16px base from Figma */
+    --aura-font-family: 'Noto Sans', var(--aura-font-family-system);
+    --aura-base-font-size: 16;
+
+    /* Density — Figma input-field-height: 48 implies spacious+ */
+    --aura-base-size: 24;
+
+    /* AppLayout sits flush with the viewport edges in the design */
+    --aura-app-layout-inset: 0px;
+
+    /* Avatar palette — first user color from Figma */
+    --vaadin-user-color-0: #b77c60;
+
+    /* Input field border — Figma vaadin-input-field-border-color */
+    --vaadin-input-field-border-color: #1c425a29;
+    --vaadin-input-field-border-width: 1px;
+}
+
+/* Primary button — Figma uses the flat accent color #6AB4AC, not the
+   surface-level-3 darkening Aura applies by default. */
+vaadin-button[theme~="primary"] {
+    --aura-surface-opacity: 0;
+    background: var(--aura-accent-color) !important;
+    color: #fff !important;
+}
+
+vaadin-button[theme~="primary"] vaadin-icon {
+    color: #fff !important;
+}

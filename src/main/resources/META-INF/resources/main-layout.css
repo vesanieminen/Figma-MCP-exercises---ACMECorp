@@ -1,0 +1,123 @@
+/* AcmeCorp shell — additions on top of Aura's dark drawer */
+
+vaadin-app-layout.acme-shell::part(navbar) {
+    display: none;
+}
+
+vaadin-app-layout.acme-shell {
+    --vaadin-app-layout-drawer-width: 272px;
+}
+
+vaadin-app-layout.acme-shell::part(drawer) {
+    background: #395567;
+    background-image: none;
+}
+
+vaadin-app-layout.acme-shell .drawer-inner {
+    padding: 0;
+    gap: 0;
+    height: 100%;
+}
+
+vaadin-app-layout.acme-shell .logo-container {
+    padding: 24px;
+}
+
+vaadin-app-layout.acme-shell .acme-logo {
+    width: 138px;
+    height: 56px;
+    color: #fff;
+}
+
+vaadin-app-layout.acme-shell .acme-nav {
+    flex: 1;
+    padding: 0 16px;
+    gap: 0;
+}
+
+vaadin-app-layout.acme-shell .nav-section {
+    margin-top: 16px;
+}
+
+vaadin-app-layout.acme-shell .nav-section-label {
+    display: block;
+    padding: 6px 12px;
+    color: var(--vaadin-text-color-secondary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item {
+    margin-bottom: 2px;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item {
+    --vaadin-side-nav-item-background: transparent;
+    --vaadin-side-nav-item-text-color: #fff;
+    --aura-accent-color: #fff;
+    --aura-accent-color-light: #fff;
+    --aura-accent-color-dark: #fff;
+    --aura-accent-text-color: #fff;
+    --aura-accent-text-color-light: #fff;
+    --aura-accent-text-color-dark: #fff;
+    --vaadin-color-accent: #fff;
+    margin-bottom: 2px;
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item::part(item) {
+    border-radius: 8px;
+    padding: 8px 12px;
+    min-height: 40px;
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item::part(link) {
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item:hover::part(item) {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item[active]::part(item) {
+    background: rgba(255, 255, 255, 0.14) !important;
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item[active]::part(link) {
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item > vaadin-icon {
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell vaadin-side-nav-item[active] > vaadin-icon {
+    color: #fff !important;
+}
+
+vaadin-app-layout.acme-shell .nav-spacer {
+    flex: 1;
+    min-height: 0;
+}
+
+vaadin-app-layout.acme-shell .user-button {
+    margin: 12px 16px 16px;
+    padding: 0;
+    width: calc(100% - 32px);
+    align-items: center;
+    gap: 8px;
+}
+
+vaadin-app-layout.acme-shell .user-button .user-name {
+    font-size: 14px;
+    flex: 1;
+    padding-inline-start: 4px;
+}
+
+vaadin-app-layout.acme-shell .user-button .user-chevron {
+    color: var(--vaadin-text-color-secondary);
+    width: 16px;
+    height: 16px;
+}
